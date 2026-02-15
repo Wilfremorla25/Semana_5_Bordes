@@ -1,0 +1,51 @@
+.Borde_1{
+  width: 300px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /*bordes*/
+  border-style: solid;
+  border-width: 15px; 
+  border-color: red blue green black; 
+  
+  /* Fondo azul */
+  background: linear-gradient(to right, blue, lightblue);
+  color: white;
+  font-family: serif;
+  font-size: 75px;
+  position: relative; left: 200px; top: 150px;
+  border-radius: 15px
+
+}
+
+.Borde_2{
+  width: 300px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /*bordes*/
+  border-style: solid;
+  border-width: 15px; 
+  border-image: linear-gradient(to right, blue, rgb(108, 164, 202));
+  border-image-slice: 1;
+  
+  /* Fondo azul */
+  background: black;
+  color: white;
+  font-family: serif;
+  font-size: 75px;
+  margin-top: 200px;
+  margin-left: 200px;
+
+}
+
+.Name{
+    font-size: 75px; 
+    margin-top: 200px;
+    margin-bottom: 100px;
+    position: relative; left: 200px; top: 150px;
+}
