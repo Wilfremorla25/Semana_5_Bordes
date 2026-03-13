@@ -5,12 +5,12 @@
   align-items: center;
   justify-content: center;
   
-  /*bordes*/
+  
   border-style: solid;
   border-width: 15px; 
   border-color: red blue green black; 
   
-  /* Fondo azul */
+ 
   background: linear-gradient(to right, blue, lightblue);
   color: white;
   font-family: serif;
@@ -27,13 +27,13 @@
   align-items: center;
   justify-content: center;
   
-  /*bordes*/
+
   border-style: solid;
   border-width: 15px; 
   border-image: linear-gradient(to right, blue, rgb(108, 164, 202));
   border-image-slice: 1;
   
-  /* Fondo azul */
+ 
   background: black;
   color: white;
   font-family: serif;
